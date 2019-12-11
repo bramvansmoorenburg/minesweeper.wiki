@@ -1,6 +1,7 @@
 Welcome to the minesweeper wiki!
 
 descriptions of every file:
+
 minefield generator: generates an excel file for a single field
 
 minesweeper v1: solves a single minefield step by step (outdated)
